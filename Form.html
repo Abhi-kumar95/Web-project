@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+            width: 350px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        label {
+            font-size: 14px;
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+            color: #444;
+        }
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+            outline: none;
+            transition: 0.2s;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: #007bff;
+        }
+        textarea {
+            height: 80px;
+            resize: none;
+        }
+        .btn-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 15px;
+        }
+        button {
+            width: 48%;
+            padding: 10px;
+            font-size: 14px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .submit-btn {
+            background-color: #007bff;
+            color: white;
+        }
+        .reset-btn {
+            background-color: #dc3545;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <h2>Admission Form</h2>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter full name" required>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="father-name">Father's Name</label>
+    <input type="text" id="father-name" name="father_name" placeholder="Enter father's name" required>
+
+    <label for="address">Address</label>
+    <textarea id="address" name="address" placeholder="Enter full address"></textarea>
+
+    <label for="qualification">Qualification</label>
+    <select id="qualification" name="qualification">
+        <option value="10th">10th</option>
+        <option value="12th">12th</option>
+        <option value="Graduation">Graduation</option>
+    </select>
+
+    <label for="state">State</label>
+    <select id="state" name="state">
+        <option value="">Select State</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Punjab">Punjab</option>
+        <option value="Bihar">Bihar</option>
+    </select>
+
+    <label for="image">Upload Image</label>
+    <input type="file" id="image" name="image" accept="image/*">
+
+    <label for="sign">Upload Signature</label>
+    <input type="file" id="sign" name="sign" accept="image/*">
+
+    <div class="btn-group">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+    </div>
+</form>
+
+</body>
+</html>
